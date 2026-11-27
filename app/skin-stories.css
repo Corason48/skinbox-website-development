@@ -37,7 +37,7 @@
 .stories-heading h2 { margin: 7px 0 0; font: 31px Georgia, serif; letter-spacing: -.03em; }
 .stories-heading .button { padding: 12px 17px; white-space: nowrap; }
 .stories-table-wrap { overflow-x: auto; border: 1px solid #efdfdf; border-radius: 9px; background: #fff; box-shadow: 0 12px 34px #7f4d540b; }
-.stories-table { width: 100%; min-width: 850px; border-collapse: collapse; text-align: left; }
+.stories-table { width: 100%; min-width: 1000px; border-collapse: collapse; text-align: left; }
 .stories-table th, .stories-table td { padding: 16px 15px; border-bottom: 1px solid #f1e7e5; vertical-align: top; }
 .stories-table thead th { color: #8b7177; background: #fbf4f2; font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
 .stories-table tbody th { color: #a63865; font-size: 11px; white-space: nowrap; }
@@ -53,6 +53,9 @@
 .story-dialog-head h2 { margin: 7px 0 4px; font: 29px Georgia, serif; }
 .story-dialog-head p { margin: 0; color: #806c70; font-size: 11px; }
 .story-dialog-close { display: grid; place-items: center; width: 36px; height: 36px; flex: 0 0 auto; border: 1px solid #eadbdd; border-radius: 50%; color: #67555a; background: #fff; cursor: pointer; }
+.story-dialog-contact { padding: 15px 0; border-bottom: 1px solid #f1e7e5; }
+.story-dialog-contact h3 { margin: 0 0 9px; color: #a63865; font: 18px Georgia, serif; }
+.story-dialog-contact p { margin: 5px 0; color: #67555a; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
 .story-dialog-content { display: grid; gap: 0; }
 .story-dialog-content section { padding: 15px 0; border-bottom: 1px solid #f1e7e5; }
 .story-dialog-content h3 { margin: 0 0 5px; color: #a63865; font-size: 11px; }
