@@ -44,6 +44,20 @@
 .stories-table tbody th small { display: block; margin-top: 5px; color: #9b878b; font-size: 9px; font-weight: 400; }
 .stories-table td { max-width: 190px; color: #67555a; font-size: 11px; line-height: 1.55; }
 .stories-table tbody tr:last-child > * { border-bottom: 0; }
+.story-view-button { display: inline-flex; align-items: center; gap: 7px; padding: 8px 10px; border: 1px solid #eadbdd; border-radius: 6px; color: #a63865; background: #fffaf8; font: inherit; font-size: 11px; cursor: pointer; }
+.story-view-button:hover { border-color: #bd3f70; background: #fdf2f4; }
+.story-view-button:focus-visible, .story-dialog-close:focus-visible { outline: 3px solid #bd3f7080; outline-offset: 2px; }
+.story-dialog { position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); width: min(560px, calc(100vw - 32px)); max-height: min(78vh, 720px); overflow: auto; padding: 26px; border: 1px solid #efdfdf; border-radius: 12px; color: #36262c; background: #fffaf8; box-shadow: 0 24px 80px #36262c38; }
+.story-dialog::backdrop { background: #24171d75; backdrop-filter: blur(3px); }
+.story-dialog-head { display: flex; justify-content: space-between; gap: 20px; padding-bottom: 19px; border-bottom: 1px solid #f0e2e1; }
+.story-dialog-head h2 { margin: 7px 0 4px; font: 29px Georgia, serif; }
+.story-dialog-head p { margin: 0; color: #806c70; font-size: 11px; }
+.story-dialog-close { display: grid; place-items: center; width: 36px; height: 36px; flex: 0 0 auto; border: 1px solid #eadbdd; border-radius: 50%; color: #67555a; background: #fff; cursor: pointer; }
+.story-dialog-content { display: grid; gap: 0; }
+.story-dialog-content section { padding: 15px 0; border-bottom: 1px solid #f1e7e5; }
+.story-dialog-content h3 { margin: 0 0 5px; color: #a63865; font-size: 11px; }
+.story-dialog-content p { margin: 0; color: #67555a; font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+.story-dialog-privacy { margin: 17px 0 0; padding: 12px; border-radius: 7px; color: #806c70; background: #f8f0ed; font-size: 10px; line-height: 1.6; }
 .stories-empty { display: grid; justify-items: center; padding: 54px 22px; border: 1px solid #efdfdf; border-radius: 9px; background: #fff; text-align: center; }
 .stories-empty-mark { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 16px; border-radius: 50%; color: #bd3f70; background: #f8e9eb; }
 .stories-empty h3 { margin: 0 0 8px; font: 23px Georgia, serif; }
