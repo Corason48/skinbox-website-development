@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
+import './skin-stories.css'
 
 export const metadata: Metadata = {
   title: 'SkinBox | Your Skin, Your Needs, Your Box',

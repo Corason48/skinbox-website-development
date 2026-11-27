@@ -14,9 +14,9 @@ export default function Home() {
     <main>
       <header className="site-header">
         <Link className="brand" href="/" aria-label="SkinBox home"><span className="brand-mark"><Leaf size={30} /></span><span><strong>SkinBox</strong><small>Your Skin, Your Needs, Your Box.</small></span></Link>
-        <nav aria-label="Main navigation"><a href="#about">About us</a><a href="#boxes">Our boxes</a><Link href="/questionnaire">Skin analysis</Link></nav>
+        <nav aria-label="Main navigation"><a href="#about">About us</a><a href="#boxes">Our boxes</a><Link href="/questionnaire">Skin analysis</Link><Link href="/skin-stories">Skin stories</Link></nav>
         <Link className="header-cta" href="/questionnaire">Build your box <ArrowRight size={16} /></Link>
-        <details className="mobile-nav"><summary aria-label="Open navigation"><Menu /></summary><div><a href="#about">About us</a><a href="#boxes">Our boxes</a><Link href="/questionnaire">Skin analysis</Link></div></details>
+        <details className="mobile-nav"><summary aria-label="Open navigation"><Menu /></summary><div><a href="#about">About us</a><a href="#boxes">Our boxes</a><Link href="/questionnaire">Skin analysis</Link><Link href="/skin-stories">Skin stories</Link></div></details>
       </header>
 
       <section className="hero" id="about">
@@ -38,7 +38,7 @@ export default function Home() {
       <section className="how-section"><div className="how-art"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="how-seal"><Leaf size={38}/><span>SKINBOX</span><small>CARE, CURATED</small></div><span className="how-star">✳</span></div><div className="how-copy"><span className="eyebrow">YOUR SKIN, YOUR NEEDS, YOUR BOX</span><h2>A little insight.<br/><em>A lot more confidence.</em></h2><p>Share your skin type, what matters to you, and the budget that feels right. We’ll use your answers to shape a considered product selection and a routine guide that’s easy to follow.</p><div className="steps"><div><span>01</span><p><b>Tell us about you</b><small>Your skin, habits & preferences</small></p></div><div><span>02</span><p><b>We curate your box</b><small>Chosen around your answers</small></p></div><div><span>03</span><p><b>Feel good in your routine</b><small>Simple guidance, made personal</small></p></div></div><Link className="button button-primary" href="/questionnaire">Start your skin analysis <ArrowRight size={17}/></Link></div></section>
 
       <section className="closing-cta"><span className="closing-flower">✿</span><div><span className="eyebrow">YOUR NEXT CHAPTER IN SKINCARE</span><h2>Ready to meet your SkinBox?</h2><p>Your answers are a first step toward a routine that feels right for you.</p></div><Link className="button button-light" href="/questionnaire">Build my SkinBox <ArrowRight size={17}/></Link></section>
-      <footer className="footer"><Link className="footer-brand" href="/">SkinBox<span>®</span></Link><p>Your Skin, Your Needs, Your Box.</p><span>Made with care for women in Algeria · <a href="mailto:hello@skinbox.dz">Say hello</a></span><small>SkinBox is a personalised skincare service. Product recommendations are not medical advice.</small></footer>
+      <footer className="footer"><Link className="footer-brand" href="/">SkinBox<span>®</span></Link><p>Your Skin, Your Needs, Your Box.</p><span>Made with care for women in Algeria · <Link href="/skin-stories">Skin stories</Link> · <a href="mailto:hello@skinbox.dz">Say hello</a></span><small>SkinBox is a personalised skincare service. Product recommendations are not medical advice.</small></footer>
     </main>
   )
 }
