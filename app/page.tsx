@@ -2,11 +2,11 @@ import Link from 'next/link'
 import { ArrowRight, BadgeCheck, Droplets, Gem, Headset, Leaf, Menu, ShieldCheck, Sparkles, Truck } from 'lucide-react'
 
 const boxes = [
-  { icon: Droplets, title: 'Dry skin', text: 'Deep hydration & nourishment' },
-  { icon: Sparkles, title: 'Oily skin', text: 'Oil control & a fresh feel' },
-  { icon: Leaf, title: 'Combination', text: 'Balance for every zone' },
-  { icon: ShieldCheck, title: 'Sensitive skin', text: 'Gentle care, thoughtfully chosen' },
-  { icon: Gem, title: 'Glow & care', text: 'A routine made for your goals' },
+  { icon: Droplets, title: 'Dry skin', text: 'Deep hydration & nourishment', slug: 'dry-skin' },
+  { icon: Sparkles, title: 'Oily skin', text: 'Oil control & a fresh feel', slug: 'oily-skin' },
+  { icon: Leaf, title: 'Combination', text: 'Balance for every zone', slug: 'combination' },
+  { icon: ShieldCheck, title: 'Sensitive skin', text: 'Gentle care, thoughtfully chosen', slug: 'sensitive-skin' },
+  { icon: Gem, title: 'Glow & care', text: 'A routine made for your goals', slug: 'glow-care' },
 ]
 
 export default function Home() {
@@ -33,7 +33,7 @@ export default function Home() {
 
       <section className="trust-strip" aria-label="SkinBox benefits"><div><Gem /><span><b>Made for you</b><small>Personalised skincare</small></span></div><div><Truck /><span><b>Across Algeria</b><small>Delivery to your door</small></span></div><div><ShieldCheck /><span><b>Brands you trust</b><small>Carefully selected</small></span></div><div><Headset /><span><b>Here to help</b><small>Support, always</small></span></div></section>
 
-      <section className="boxes-section" id="boxes"><div className="section-heading"><span className="eyebrow">A BOX THAT GETS YOU</span><h2>Skincare should feel <em>simple.</em></h2><p>Whether you’re starting fresh or fine-tuning your routine, your box begins with your needs.</p></div><div className="box-grid">{boxes.map(({ icon: Icon, title, text }, index) => <article className="skin-card" key={title}><span className="card-number">0{index + 1}</span><span className="card-icon"><Icon /></span><h3>{title}</h3><p>{text}</p><Link href="/questionnaire" aria-label={`Find your ${title} SkinBox`}>Find your fit <ArrowRight size={15} /></Link></article>)}</div></section>
+      <section className="boxes-section" id="boxes"><div className="section-heading"><span className="eyebrow">A BOX THAT GETS YOU</span><h2>Skincare should feel <em>simple.</em></h2><p>Whether you’re starting fresh or fine-tuning your routine, your box begins with your needs.</p></div><div className="box-grid">{boxes.map(({ icon: Icon, title, text, slug }, index) => <article className="skin-card" key={title}><span className="card-number">0{index + 1}</span><span className="card-icon"><Icon /></span><h3>{title}</h3><p>{text}</p><Link href={`/boxes/${slug}`} aria-label={`Find your ${title} SkinBox`}>Find your fit <ArrowRight size={15} /></Link></article>)}</div></section>
 
       <section className="how-section"><div className="how-art"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="how-seal"><Leaf size={38}/><span>SKINBOX</span><small>CARE, CURATED</small></div><span className="how-star">✳</span></div><div className="how-copy"><span className="eyebrow">YOUR SKIN, YOUR NEEDS, YOUR BOX</span><h2>A little insight.<br/><em>A lot more confidence.</em></h2><p>Share your skin type, what matters to you, and the budget that feels right. We’ll use your answers to shape a considered product selection and a routine guide that’s easy to follow.</p><div className="steps"><div><span>01</span><p><b>Tell us about you</b><small>Your skin, habits & preferences</small></p></div><div><span>02</span><p><b>We curate your box</b><small>Chosen around your answers</small></p></div><div><span>03</span><p><b>Feel good in your routine</b><small>Simple guidance, made personal</small></p></div></div><Link className="button button-primary" href="/questionnaire">Start your skin analysis <ArrowRight size={17}/></Link></div></section>
 
